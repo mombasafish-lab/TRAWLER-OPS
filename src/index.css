@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #07111f;
+  --surface:  #0d1e33;
+  --surface2: #122540;
+  --border:   #1a3355;
+  --border2:  #234570;
+  --accent:   #e8a020;
+  --accent2:  #f0bc5a;
+  --teal:     #22d3a0;
+  --red:      #e05050;
+  --blue:     #4a9cf6;
+  --text:     #cdd8e8;
+  --text2:    #7a98b8;
+  --text3:    #4a6888;
+  --nav-w:    220px;
+  --top-h:    54px;
+  --radius:   6px;
+  --font-ui:  'Syne', sans-serif;
+  --font-mono:'DM Mono', monospace;
+}
+
+[data-theme="light"] {
+  --bg:      #edf2f7;
+  --surface: #ffffff;
+  --surface2:#f0f5fb;
+  --border:  #cbd5e0;
+  --border2: #a0aec0;
+  --text:    #1a2b40;
+  --text2:   #4a6080;
+  --text3:   #8a9bb0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, select, textarea { font-family: var(--font-mono); background: none; color: var(--text); border: none; outline: none; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+table { border-collapse: collapse; width: 100%; }
+th { font-family: var(--font-ui); font-weight: 600; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--text3); }
+td { color: var(--text); }
+th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+tr:hover td { background: var(--surface2); }
+
+.mono { font-family: var(--font-mono); }
+.tag {
+  display: inline-block; padding: 2px 8px; border-radius: 20px;
+  font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+}
+.tag-green  { background: rgba(34,211,160,.15); color: var(--teal); }
+.tag-amber  { background: rgba(232,160,32,.15);  color: var(--accent2); }
+.tag-red    { background: rgba(224,80,80,.15);   color: var(--red); }
+.tag-blue   { background: rgba(74,156,246,.15);  color: var(--blue); }
+.tag-gray   { background: rgba(122,152,184,.1);  color: var(--text2); }
